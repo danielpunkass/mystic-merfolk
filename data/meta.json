@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-20T09:45:52+00:00",
+  "lastSynced": "2026-12-20T10:00:44+00:00",
   "season": "off",
   "today": "2026-12-20",
   "beach": "Shannon Beach @ Upper Mystic (DCR)",
@@ -13,9 +13,11 @@
     "status": "off-season"
   },
   "cso": {
-    "status": "ok",
+    "status": "error",
     "count": 0
   },
-  "errors": [],
+  "errors": [
+    "cso: HTTP Error 504: Gateway Time-out"
+  ],
   "schemaVersion": 1
 }
